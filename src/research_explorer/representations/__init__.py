@@ -1,1 +1,0 @@
-"""Research Explorer package."""
